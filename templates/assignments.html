@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Assignments</h2>
+
+{% for a in assignments %}
+
+<h3>{{ a.title }}</h3>
+
+<p>{{ a.description }}</p>
+
+<p>{{ a.deadline }}</p>
+
+<a href="/submit/{{ a.id }}/">
+Submit
+</a>
+
+<hr>
+
+{% endfor %}
+
+{% endblock %}
